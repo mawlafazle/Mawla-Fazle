@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mawla Fazle - Personal Web</title>
+<link rel="icon" href="image/Profil_Mawla.png" type="image/png">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* PROFILE */
+.profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile img.profile-photo {
+    width: 140px; /* lebih besar */
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.profile h2 {
+    margin-bottom: 5px;
+}
+
+.profile p {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* SOCIAL ICON */
+.social-icons {
+    margin-top: 12px;
+}
+
+.social-icons a {
+    margin: 0 10px;
+    display: inline-block;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* PRODUCT GRID */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.price {
+    font-weight: bold;
+    color: #000;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.card button {
+    padding: 8px 15px;
+    border: none;
+    background-color: #000;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background-color: #333;
+}
+
+/* EXTRA BUTTONS */
+.extra-section {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.big-btn {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.big-btn:hover {
+    background: #eee;
+}
+
+.whatsapp {
+    background: #25D366;
+    color: white;
+}
+
+.drive {
+    background: #4285F4;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: gray;
+    font-size: 14px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- PROFILE -->
+    <div class="profile">
+        <img src="image/Profil_Mawla.png" alt="Profile" class="profile-photo">
+        <h2>Mawla Fazle</h2>
+        <p>Mahasiswa Manajemen, Bisnis, Keuangan and<br> Content Creator ✨<br></p>
+
+        <div class="social-icons">
+            <a href="https://youtube.com/" target="_blank">
+                <img src="image/Image_yt.png" alt="YouTube">
+            </a>
+            <a href="https://www.instagram.com/takberorbit" target="_blank">
+                <img src="image/Image_ig.png" alt="Instagram">
+            </a>
+            <a href="https://www.tiktok.com/@takberorbit" target="_blank">
+                <img src="image/Image_tt.png" alt="TikTok">
+            </a>
+            <a href="https://wa.me/6283140835650" target="_blank">
+                <img src="image/Image_wa.png" alt="WhatsApp">
+            </a>
+        </div>
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="product-grid">
+
+        <div class="card">
+            <img src="image/Image_excel.jpeg" alt="">
+            <h3>Belajar Excel Bareng, file latihan dibawah</h3>
+            <p class="price">Gratis !!!</p>
+            <p class="old-price">IDR 300,000</p>
+            <button>Buka Disini</button>
+        </div>
+
+        <div class="card">
+            <img src="image/Image_canva.jpeg" alt="">
+            <h3>Belajar Canva Bareng, bahan file dibawah</h3>
+            <p class="price">Gratis !!!</p>
+            <p class="old-price">IDR 200,000</p>
+            <button>Buka Disini</button>
+        </div>
+
+        <div class="card">
+            <img src="image/Image_keuangan.jpeg" alt="">
+            <h3>Belajar Akuntansi & Keuangan Bareng, file dibawah</h3>
+            <p class="price">Gratis !!!</p>
+            <p class="old-price">IDR 150,000</p>
+            <button>Buka Disini</button>
+        </div>
+
+        <!-- <div class="card">
+            <img src="product4.jpg" alt="">
+            <h3>Wedding Planner Template</h3>
+            <p class="price">IDR 99,000</p>
+            <p class="old-price">IDR 300,000</p>
+            <button>Beli Sekarang</button>
+        </div> -->
+
+    </div>
+
+    <!-- EXTRA BUTTONS -->
+    <div class="extra-section">
+        <!-- <a href="#" class="big-btn">AI bikin video produk gacor!!</a> -->
+        <a href="https://wa.me/6283140835650" class="big-btn whatsapp">WhatsApp Endorsement Only</a>
+        <!-- <a href="#" class="big-btn drive">Catatan Digital Marketing Gw FREE</a> -->
+    </div>
+
+    <footer>
+        <p>made with ❤️</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
